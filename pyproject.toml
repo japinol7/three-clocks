@@ -1,7 +1,7 @@
 [project]
 name = "three-clocks"
 version = "1.0.0"
-description = "Add your description here"
+description = "three-clocks"
 readme = "README.md"
 requires-python = ">=3.15"
 dependencies = [
