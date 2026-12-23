@@ -370,5 +370,8 @@ class Game:
         self.help_info = HelpInfo()
         self.debug_info = DebugInfo(self)
 
+        # Repeat setting app start time close to the app loop
+        self.start_time = pg.time.get_ticks()
+
         not self.done and log.info("Start game")
         self._game_loop()

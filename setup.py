@@ -9,7 +9,7 @@ setup(
     long_description="Three Clocks",
     url='https://github.com/japinol7/three-clocks',
     packages=['threeclocks'],
-    python_requires='>=3.13',
+    python_requires='>=3.15',
     install_requires=['pygame-ce', 'pygame-gui'],
     entry_points={
         'console_scripts': [

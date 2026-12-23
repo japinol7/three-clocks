@@ -61,7 +61,7 @@ class UIMainMenu:
             manager=self.manager,
             html_message=
             "<p>Three Clocks by @japinol.</p>"
-            "<p>(c) Joan A. Pinol 2023, 2024, 2025.</p>"
+            "<p>(c) Joan A. Pinol 2023, 2024, 2025, 2027.</p>"
             f'''<p>Website: <a href="{APP_WEBSITE_URL}">{APP_WEBSITE_URL}</a> </p>\n'''
             "This is a very minimal game example.\n"
             "This game has two levels.\n"
